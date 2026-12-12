@@ -26,6 +26,7 @@ Plugins that are maintained and published by their authors. To add yours, open a
 
 | Plugin | Author | |
 |---|---|---|
+| [`wmpfdebugger-plugin-miniapp-mcp`](https://github.com/tom613951/wmpfdebugger-plugin-miniapp-mcp) | tom613951 | MCP server over stdio for all connected miniapps |
 
 ## Development
 

@@ -26,6 +26,7 @@ npm install --prefix ~/.wmpfdebugger/plugins @wmpfdebugger/init-script
 
 | 插件 | 作者 | |
 |---|---|---|
+| [`wmpfdebugger-plugin-miniapp-mcp`](https://github.com/tom613951/wmpfdebugger-plugin-miniapp-mcp) | tom613951 | 将已连接小程序暴露为 stdio MCP Server |
 
 ## 开发
 
