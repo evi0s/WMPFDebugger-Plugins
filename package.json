@@ -1,0 +1,17 @@
+{
+  "name": "wmpfdebugger-plugins",
+  "private": true,
+  "license": "GPL-2.0-only",
+  "author": "evi0s",
+  "workspaces": [
+    "*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "@wmpfdebugger/plugin-api": "^1.0.0",
+    "typescript": "^5.9.2"
+  }
+}

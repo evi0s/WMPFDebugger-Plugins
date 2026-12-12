@@ -1,0 +1,26 @@
+{
+  "name": "@wmpfdebugger/init-script",
+  "version": "0.1.0",
+  "description": "WMPFDebugger plugin: evaluate a script in every miniapp",
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "license": "GPL-2.0-only",
+  "author": "evi0s",
+  "contributors": [
+    "laurenthuang (https://github.com/laurenthuang)"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/evi0s/WMPFDebugger-Plugins.git",
+    "directory": "init-script"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "prepack": "npm run build"
+  }
+}
