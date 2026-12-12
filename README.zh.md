@@ -13,6 +13,7 @@
 | 插件 | |
 |---|---|
 | [`@wmpfdebugger/init-script`](init-script) | 在每个小程序中执行一段脚本 |
+| [`@wmpfdebugger/miniapp-mcp`](miniapp-mcp) | 将已连接的小程序以 stdio MCP Server 暴露给 AI 客户端 |
 
 ```bash
 npm install --prefix ~/.wmpfdebugger/plugins @wmpfdebugger/init-script

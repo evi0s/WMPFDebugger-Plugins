@@ -13,6 +13,7 @@ Every folder of this repository is one plugin, published as `@wmpfdebugger/<fold
 | Plugin | |
 |---|---|
 | [`@wmpfdebugger/init-script`](init-script) | Evaluate a script in every miniapp |
+| [`@wmpfdebugger/miniapp-mcp`](miniapp-mcp) | Expose the connected miniapps as an MCP server over stdio |
 
 ```bash
 npm install --prefix ~/.wmpfdebugger/plugins @wmpfdebugger/init-script
